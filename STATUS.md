@@ -6,6 +6,7 @@
 Browser-Spiel zur Finanzbildung für Jugendliche (12–17), entstanden aus dem GDD „KLEINGEDRUCKTES // DEAL-DESK“.
 Phaser 3.80.1, eine einzige HTML-Datei, Grafik und Sound komplett prozedural (keine Bild-/Audio-Dateien).
 
+- **Live (öffentlich, Netlify):** https://kleingedrucktes-deal-desk.netlify.app – Projekt `kleingedrucktes-deal-desk`, Site-ID `dcb51800-10d4-4af5-a55a-70cd3867080e`. Neu deployen: `python3 tools/build.py`, dann Netlify-MCP `deploy-site` mit dieser Site-ID (veröffentlicht `dist/` laut `netlify.toml`). Die Cloud-Umgebung „deal-desk“ erlaubt dafür die Hosts `netlify-mcp.netlify.app` und `kleingedrucktes-deal-desk.netlify.app`; Node-Uploader mit `NODE_USE_ENV_PROXY=1` starten.
 - Privater Testlink (claude.ai-Artifact): https://claude.ai/artifact/SpKoKf6o4MqniDPUsYBA45
   In einer neuen Session mit `Artifact action:"read"` + dieser URL laden; Updates immer mit `url` veröffentlichen, sonst entsteht ein neuer Link.
 - Quelle: `index.html` (Artifact-Format: kein `<!doctype>`/`<head>`, lädt Phaser von cdnjs und Schriften von Google Fonts).
@@ -27,7 +28,7 @@ Phaser 3.80.1, eine einzige HTML-Datei, Grafik und Sound komplett prozedural (ke
 ## Offene Punkte / Ideen
 - Auf echtem Handy noch nicht final getestet: Finger-Versatz von Lupe/UV, kompaktere Leiste (Phil testet).
 - Echter Chrome-Test: Claude-in-Chrome erreichte die Cloud-Session nicht.
-- Hosting entscheiden (siehe README): für den Jam itch.io, dauerhaft Netlify oder GitHub Pages.
+- Für den Jam zusätzlich itch.io (ZIP aus `dist/`).
 - Spielzeit pro Fall mit echten Testern prüfen (Ziel 45–60 s).
 - Bon zeigt max. 14 Fälle.
 

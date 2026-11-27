@@ -6,6 +6,7 @@ Taschenrechner und Beweis-Stift findest du die Haken im Kleingedruckten und stem
 Eine Schicht dauert 5 Minuten.
 
 ## Starten
+- **Live:** https://kleingedrucktes-deal-desk.netlify.app
 - Hosting-Version: Ordner `dist/` auf einen beliebigen statischen Webserver legen und `index.html` öffnen.
   Läuft ohne externe Requests (Phaser und Schriften liegen lokal).
 - Lokal testen: `cd dist && python3 -m http.server` und http://localhost:8000 öffnen.

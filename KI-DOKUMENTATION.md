@@ -7,10 +7,15 @@
 **Ideenfindung mit drei KIs**
 - Briefing an Claude mit dem Auftrag: ein Spiel, das schnell zu entwickeln ist, Kindern Spaß macht und gleichzeitig etwas beibringt.
 - Dieselbe Aufgabe an Gemini und ChatGPT. Von jeder KI je drei Vorschläge, alle Vorschläge mit den anderen KIs gegengecheckt.
-- Erster Ansatz in Claude: ein Spiel im Look eines Smartphones, man bekommt Angebote, nimmt an oder lehnt ab und darf sein Budget nicht sprengen.
 - Verworfen: ein actionreiches Tower-Defense-Spiel (gute Angebote durchlassen, schlechte abschießen). Besserer Game Flow, aber für Kinder zu wenig Lerneffekt.
 - Verworfen: ein Hexagon-Kartenspiel, bei dem man die richtigen Deals wählen muss, um weiterzukommen. Für den Zeitrahmen zu kompliziert.
-- Entscheidung: ein von „Papers, Please“ inspiriertes Detektivspiel am Schreibtisch.
+
+**Zwei Prototypen gebaut, getestet und verworfen**
+- Prototyp 1 „Gratis.“: Das Spiel ist ein Handy. Ein Monat als 15-Jährige:r in 3,5 Minuten, Push-Angebote mit Fallen (Probeabo, Fake-Countdown, Ratenkauf, Glücksrad, Handy für 1 €), ein absichtlich mühsamer Kündigungsweg, am Ende ein Kontoauszug, der jede Falle markiert. Mit Claude Code gebaut und mit drei Strategien automatisch durchgespielt: alles Ja (pleite), alles Nein (Geld da, Freunde weg), clever (Sieg).
+- Beim eigenen Test verworfen: kein Rhythmus, man wartet nur auf Pop-ups. Wer ahnt, worauf das Spiel hinausläuft, sagt einfach zu allem Nein. Und ohne echtes Spiel dahinter will niemand die Gems, anders als bei meinem Sohn, für den der nächste Skin wirklich zählt.
+- Prototyp 2 „Gemstorm“: Perspektivwechsel. Man ist Monetization Designer und baut die Tricks selbst in den Shop eines Handyspiels ein, nach dem Vorbild des Cambridge-Spiels „Bad News“. Mit 3D-Szene in three.js, Balancing vorab per Simulation geprüft.
+- Verworfen, weil die Täter-Rolle für 12-Jährige die falsche Perspektive ist: Man übt, wie Abzocke funktioniert, statt wie man sich davor schützt.
+- Entscheidung danach: ein von „Papers, Please“ inspiriertes Detektivspiel am Schreibtisch. Hier decken die Jugendlichen die Tricks selbst auf, aus ihrer eigenen Sicht.
 
 **Entwicklung in Claude Code**
 - Web-basiert entwickelt (Phaser, eine HTML-Datei, Grafik und Sound im Code erzeugt), damit es ohne Installation im Browser läuft.

@@ -47,7 +47,6 @@ einordnen · Budget und Teilhabe ausbalancieren.
 | `index.html` | Quelle (Entwicklungsfassung, lädt Phaser und Schriften aus dem Netz) |
 | `tools/build.py` | Baut `dist/` mit lokalem Phaser und lokalen Schriften; `--zip` erzeugt `deal-desk-web.zip` |
 | `dist/` | Fertige Hosting-Version, liegt auf Netlify |
-| `STATUS.md` | Entwicklungsstand und Hinweise für die Weiterarbeit |
 
 Lokal starten: `cd dist && python3 -m http.server`, dann http://localhost:8000 öffnen.
 

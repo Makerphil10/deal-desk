@@ -1,6 +1,9 @@
 # Status: Kleingedrucktes // Deal-Desk
 
-Übergabe für die nächste Session. Stand: 27.11.2026.
+Übergabe für die nächste Session. Stand: 30.11.2026.
+
+**Eingereicht am 30.11.2026 beim Mini Game Jam.** Repo ist öffentlich. Einreichung: Spiel-Link (Netlify) + Repo-Link per E-Mail, Bearbeitungszeit ca. 5,5 h.
+Doku im Repo: `README.md` (Einreichungsseite mit Screenshots aus `docs/img/`), `GDD.md`, `KI-DOKUMENTATION.md` (nach Phils Diktat, inkl. Zeitaufwand).
 
 ## Kurzfassung
 Browser-Spiel zur Finanzbildung für Jugendliche (12–17), entstanden aus dem GDD „KLEINGEDRUCKTES // DEAL-DESK“.
@@ -26,11 +29,10 @@ Phaser 3.80.1, eine einzige HTML-Datei, Grafik und Sound komplett prozedural (ke
 `dealdesk_best` (Bestwert), `dealdesk_tips` (freigeschaltete Fall-IDs), `dealdesk_tour` (Tour gesehen).
 
 ## Offene Punkte / Ideen
-- Auf echtem Handy noch nicht final getestet: Finger-Versatz von Lupe/UV, kompaktere Leiste (Phil testet).
-- Echter Chrome-Test: Claude-in-Chrome erreichte die Cloud-Session nicht.
-- Für den Jam zusätzlich itch.io (ZIP aus `dist/`).
-- Spielzeit pro Fall mit echten Testern prüfen (Ziel 45–60 s).
-- Bon zeigt max. 14 Fälle.
+- Netlify-Badge „Powered by Netlify“ unten rechts liegt über dem Spiel; prüfen, ob abschaltbar, sonst GitHub Pages als Alternative.
+- Bekannte Grenzen (siehe GDD Kap. 12): Beweis-Stift noch etwas Trial-and-Error, Steuerung/Animationen glätten, Grafik-Feinschliff.
+- Spielzeit pro Fall mit echten Testern prüfen (Ziel 45–60 s); Bon zeigt max. 14 Fälle.
+- Ideen: mehr Fälle, Lehrkräfte-Modus, itch.io-Upload (ZIP aus `dist/`).
 
 ## Testen
 Headless-Chromium mit Playwright (im Container vorinstalliert). Bei Swiftshader ist die Framerate niedrig: vor Tests

@@ -33,9 +33,9 @@
 - Die KI hat das Projekt auf GitHub hochgeladen und auf Netlify gehostet, sodass es als Webseite für alle spielbar ist.
 - Getestet auf Smartphone und PC, auch von meinem 11-jährigen Sohn, der die Fälle unbedingt knacken wollte. Das Feedback ist eingeflossen, danach wurde final veröffentlicht.
 
-**Zeitaufwand (ca. 5,5 Stunden)**
-- 1 h Idee und GDD mit Claude, Gemini und ChatGPT
-- 3 h Entwicklung mit Claude
+**Zeitaufwand (ca. 4 Stunden)**
+- 0,5 h Idee und GDD mit Claude, Gemini und ChatGPT
+- 2 h Entwicklung mit Claude
 - 1 h Tests und Feedbackrunden
 - 0,5 h Dokumentation und Veröffentlichung
 

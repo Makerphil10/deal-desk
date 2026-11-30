@@ -2,7 +2,7 @@
 
 Übergabe für die nächste Session. Stand: 30.11.2026.
 
-**Eingereicht am 30.11.2026 beim Mini Game Jam.** Repo ist öffentlich. Einreichung: Spiel-Link (Netlify) + Repo-Link per E-Mail, Bearbeitungszeit ca. 5,5 h.
+**Eingereicht am 30.11.2026 beim Mini Game Jam.** Repo ist öffentlich. Einreichung: Spiel-Link (Netlify) + Repo-Link per E-Mail, Bearbeitungszeit ca. 4 h.
 Doku im Repo: `README.md` (Einreichungsseite mit Screenshots aus `docs/img/`), `GDD.md`, `KI-DOKUMENTATION.md` (nach Phils Diktat, inkl. Zeitaufwand).
 
 ## Kurzfassung
